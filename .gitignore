@@ -1,0 +1,6 @@
+# Personal data — never commit
+*.json
+!package.json
+
+# OS cruft
+.DS_Store
